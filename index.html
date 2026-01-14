@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="keywords" content="Frontend Developer, React, UI/UX, Portfolio, HTML, CSS, JavaScript">
+<title>Nishchitha | Portfolio</title>
+<link rel="icon" href="assets/favicon.ico" type="image/x-icon">
+<link rel="stylesheet" href="home.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+</head>
+<body>
+<div id="particles-js"></div>
+
+<header class="navbar">
+<div class="logo">Nishchitha<span>.</span></div>
+    <nav class="nav-links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    </nav>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+</header>
+
+<section class="hero">
+  <div class="hero-container">
+    <div class="hero-img">
+      <img src="assets\Images\NewPhoto.jpeg" alt="Nishchitha profile photo">
+    </div>
+
+    <div class="hero-text">
+      <h1>Hi, I’m <span class="highlight">Nishchitha</span></h1>
+      <h2 id="typed-text"></h2>
+      <p class="hero-subtext">
+        Entry-level Java Full Stack Developer passionate about building clean, scalable applications.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn">View Projects</a>
+        <a href="assets\pdf\NISHCHITHA_RESUME.pdf" class="btn outline" download>Download Resume</a>
+      </div>
+
+      <div class="social-links"> <a href="https://www.linkedin.com/in/nishchitha-gowda-s-918777260" target="_blank">
+        <i class="fab fa-linkedin"></i></a> <a href="https://github.com/NishhGowda" target="_blank">
+          <i class="fab fa-github"></i></a> <a href="https://www.instagram.com/nishchithaa_gowda/profilecard/?igsh=MWd2OW9zbzc2b3M4cw==" target="_blank">
+            <i class="fab fa-instagram"></i></a>
+          </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- About Section -->
+<section id="about" class="about-section">
+  <h2>About <span class="highlight">Me</span></h2>
+  <div class="about-content">
+    <p>
+  I am a Computer Science graduate with a strong interest in <span class="highlight">Java Full Stack Development</span>. I enjoy building structured backend systems and clean, responsive user interfaces.
+  </p>
+
+  <p>
+  I have hands-on experience with <strong>Java, Spring Boot, MySQL, HTML, CSS, JavaScript, and React</strong>, and I focus on writing clean, readable code while following best practices.
+  </p>
+
+  <p>
+  I am actively seeking an <strong>entry-level Java Full Stack Developer</strong> role where I can learn, contribute, and grow as part of a development team.
+  </p>
+  </div>
+</section>
+
+
+<!-- Skills Section -->
+<section id="skills" class="skills-section">
+  <h2>Skills</h2>
+
+  <div class="skills-grid">
+    <div class="skill-card">
+      <i class="fab fa-java"></i>
+      <p>Java</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="fas fa-leaf"></i>
+      <p>Spring Boot</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="fas fa-database"></i>
+      <p>MySQL</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="fab fa-html5"></i>
+      <p>HTML5</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="fab fa-css3-alt"></i>
+      <p>CSS3</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="fab fa-js"></i>
+      <p>JavaScript</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="fab fa-react"></i>
+      <p>React.js</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="fab fa-github"></i>
+      <p>Git & GitHub</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- Projects Section -->
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="projects-grid">
+
+    <!-- Java Login Module -->
+    <div class="project-card">
+      <h3>Java Login Module</h3>
+      <p>
+        Developed a secure backend authentication system using
+        <strong>Java, Servlets, Hibernate (JPA), and MySQL</strong>.
+        Implemented user registration, login validation, and session management
+        following MVC architecture.
+      </p>
+      <p class="tech-stack">
+        <strong>Tech:</strong> Java, Servlets, Hibernate (JPA), MySQL
+      </p>
+      <a href="https://github.com/NishhGowda/Java-Login-Module" target="_blank">
+        View on GitHub
+      </a>
+    </div>
+
+    <!-- Hospital Management System -->
+    <div class="project-card">
+      <h3>Hospital Management System</h3>
+      <p>
+        Built a scalable backend system using <strong>Spring Boot and MySQL</strong>
+        to manage hospitals, branches, doctors, employees, and ambulances.
+        Implemented REST APIs with CRUD operations using Spring Data JPA.
+      </p>
+      <p class="tech-stack">
+        <strong>Tech:</strong> Java, Spring Boot, Spring Data JPA, MySQL
+      </p>
+    </div>
+
+    <!-- E-Learning Application -->
+  <div class="project-card">
+  <h3>E-Learning Application</h3>
+  <p>
+    Developed a responsive e-learning platform enabling course browsing,
+    enrollment, and management with authentication-based access.
+  </p>
+  <p class="tech-stack">
+    <strong>Tech:</strong> React.js, Axios, Context API, React Router, JSON Server, CSS
+  </p>
+  <a href="https://github.com/NishhGowda/online-learning-platform" target="_blank">
+    View on GitHub
+  </a>
+  </div>
+
+
+    <!-- E-Commerce Website -->
+    <div class="project-card">
+      <h3>E-Commerce Website</h3>
+      <p>
+        Designed and developed a responsive e-commerce website using
+        <strong>HTML, CSS, and JavaScript</strong>.
+        Implemented product listings, shopping cart functionality,
+        and a smooth user experience across devices.
+      </p>
+      <p class="tech-stack">
+        <strong>Tech:</strong> HTML, CSS, JavaScript
+      </p>
+      <a href="https://github.com/NishhGowda/E-Commerce-Website" target="_blank">
+        View on GitHub
+      </a>
+    </div>
+
+    <!-- React Login / Signup App -->
+    <div class="project-card">
+      <h3>React Login & Signup Application</h3>
+      <p>
+        Built a modern authentication user interface using <strong>React.js</strong>
+        with reusable components, form validation, and responsive design.
+        Focused on clean UI and smooth user interaction.
+      </p>
+      <p class="tech-stack">
+        <strong>Tech:</strong> React.js, JavaScript, CSS
+      </p>
+      <a href="https://github.com/NishhGowda/Login-Sign-Up-page" target="_blank">
+        View on GitHub
+      </a>
+    </div>
+
+    <!-- Power BI Project -->
+  <div class="project-card">
+  <h3>Energy Consumption Trends Analysis (Power BI)</h3>
+  <p>
+    Analyzed energy consumption data to identify usage patterns, seasonal trends,
+    and cost insights across different cities, buildings, and energy types.
+    Built interactive dashboards using <strong>Power BI</strong> with data modeling,
+    DAX measures, and dynamic filters to support decision-making.
+  </p>
+  <p class="tech-stack">
+    <strong>Tech:</strong> Power BI, DAX, Power Query, Excel
+  </p>
+  </div>
+
+
+    <!-- Plastic Waste Classification -->
+    <div class="project-card">
+      <h3>Plastic Waste Classification (CNN)</h3>
+      <p>
+        Developed a CNN-based machine learning model using
+        <strong>Python, TensorFlow/Keras, and OpenCV</strong>
+        to classify plastic waste into recyclable and organic categories.
+      </p>
+      <p class="tech-stack">
+        <strong>Tech:</strong> Python, TensorFlow, Keras, OpenCV
+      </p>
+      <a href="https://github.com/NishhGowda/Waste_Classification_CNN-model" target="_blank">
+        View on GitHub
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Contact Section -->
+<section id="contact" class="contact-section">
+<h2>Contact Me</h2>
+<!-- <form class="contact-form" action="https://formspree.io/f/xqadrjlg" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required />
+    <input type="email" name="email" placeholder="Your Email" required />
+    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+</form> -->
+  <form class="contact-form" action="https://formspree.io/f/xqadrjlg" method="POST" autocomplete="off">
+  <input type="text" name="name" placeholder="Your Name" required autocomplete="off" />
+  <input type="email" name="email" placeholder="Your Email" required autocomplete="off" />
+  <textarea name="message" placeholder="Your Message" rows="5" required autocomplete="off"></textarea>
+  <button type="submit">Send Message</button>
+  </form>
+
+</section>
+
+<script src="home.js"></script>
+<script src="https://unpkg.com/scrollreveal"></script>
+
+<footer>
+  <p>© 2025 Nishchitha. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
